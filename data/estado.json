@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-19T14:27:17.532049+00:00",
+ "generado_utc": "2026-12-19T18:40:59.014599+00:00",
  "fuente": "api.ambientweather.net",
  "lecturas_nuevas": 0,
  "estacion": {
@@ -11,7 +11,7 @@
  "ultima_lectura": {
   "T": 21.0,
   "RH": 49.0,
-  "P": 1013.89,
+  "P": 1013.88,
   "G": 669.34,
   "rain_rate": 0.0,
   "rain_day": 0.0,
@@ -20,7 +20,7 @@
   "uv": 6.0,
   "Tin": 22.39,
   "t_utc": "2026-12-18T14:30:00+00:00",
-  "wind_dir": 241,
+  "wind_dir": 241.0,
   "qc": [],
   "pv_kw": 0.624
  },
@@ -2350,8 +2350,8 @@
    5.0,
    6.0,
    6.0,
-   6,
-   6
+   6.0,
+   6.0
   ],
   "ok": [
    1,
@@ -2651,7 +2651,7 @@
   "fuera_de_rango": 0,
   "posible_interior": 0,
   "lluvia_sin_humedad": 0,
-  "reinicio_contador": 1,
+  "reinicio_contador": 0,
   "hueco_previo": 0
  },
  "prediccion_actual": {
